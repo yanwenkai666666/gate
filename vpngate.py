@@ -58,7 +58,7 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
-"172.64.229.55",
+"netlify.19931110.xyz",
 ]
 
 DATA_CENTER_ORG_KEYWORDS = [
