@@ -60,7 +60,7 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
 
- "workers.cloudflare.com",
+ "workers.cloudflare.com:443",
   
   
 ]
