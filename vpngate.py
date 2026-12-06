@@ -59,8 +59,6 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
     "saas.sin.fan:443",
-    "cmcc.vvvv.ee:443",
-    "cdn.aneko.ink:443",
 ]
 
 DATA_CENTER_ORG_KEYWORDS = [
