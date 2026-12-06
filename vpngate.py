@@ -51,7 +51,7 @@ DEFAULT_VPNGATE_API = "http://www.vpngate.net/api/iphone/"
 DEFAULT_VPNGATE_MIRROR = (
     "https://raw.githubusercontent.com/fdciabdul/Vpngate-Scraper-API/main/json/data.json"
 )
-DEFAULT_OPTIMAL_API = "https://bestcf.pages.dev/wetest/ipv4.txt"
+DEFAULT_OPTIMAL_API = "https://api.soso.sryze.cc/AutoSubFBot.txt"
 
 
 # 占位符检测：命中任意一个就认为用户还没配置
