@@ -51,7 +51,7 @@ DEFAULT_VPNGATE_API = "http://www.vpngate.net/api/iphone/"
 DEFAULT_VPNGATE_MIRROR = (
     "https://raw.githubusercontent.com/fdciabdul/Vpngate-Scraper-API/main/json/data.json"
 )
-DEFAULT_OPTIMAL_API = "https://bestcf.pages.dev/tiancheng/all.txt"
+DEFAULT_OPTIMAL_API = ""
 
 
 # 占位符检测：命中任意一个就认为用户还没配置
@@ -59,7 +59,10 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
-
+"cdnjs.com",
+  "portal.cloudflarepartners.com",
+  "support.cloudflarewarp.com",
+  
 ]
 
 DATA_CENTER_ORG_KEYWORDS = [
