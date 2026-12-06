@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+d#!/usr/bin/env python3
 """VPN Gate SSTP 节点检测流水线（模板仓库）。
 
 流程:
@@ -59,9 +59,9 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 静态优选域名池（可用 EDGE_HOSTS 整体覆盖）
 DEFAULT_EDGE_HOSTS = [
-"cdnjs.com",
-  "portal.cloudflarepartners.com",
-  "support.cloudflarewarp.com",
+
+ "workers.cloudflare.com",
+  
   
 ]
 
